@@ -1,0 +1,14 @@
+{
+  "fluffysdad": {
+    "status": "suspended",
+    "keywords": ["Fluffy", "Chihuahua", "Joanne", "Password"],
+    "key_numbers": [12345, 20],
+    "key_symbols": ["!"],
+    "previously_used_passwords": ["Fluffy20!", "Password", "ILoveJoanne"],
+    "comments": [
+      "Put your comments in a section like this:",
+      "I manually added the word 'Chihuahua' as a keyword because he says Fluffy is a chihuahua, and my script only kept proper nouns.",
+      "I also included some previously used passwords that leaked in the old ChirpyHub breach. He says he changed them, so the new one may be built from the same pieces."
+    ]
+  }
+}
